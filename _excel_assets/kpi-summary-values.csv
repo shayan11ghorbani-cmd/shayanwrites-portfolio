@@ -1,0 +1,32 @@
+Metric,Value
+Revenue (matched SKUs),546.8
+COGS (matched SKUs),216.9
+Gross profit,329.9
+Gross margin,0.603328456474031
+Units sold (matched),116
+Unknown SKU lines,1
+Unknown SKU revenue (held out),29.97
+
+Category,Revenue (USD),COGS (USD),Gross profit (USD),Units,Margin
+Stationery,150.5,52.2,98.3,61,0.653156146179402
+Electronics,186,69.5,116.5,29,0.626344086021505
+Office,97.5,44.4,53.1,6,0.544615384615385
+Shipping,112.8,50.8,62,20,0.549645390070922
+Total (should match month totals),546.8,216.9,329.9,116,0.603328456474031
+
+SKU,Product,On hand,Reorder point,Short by,Status
+SKU-101,Notebook A5,40,20,0,OK
+SKU-102,Gel Pen Blue,12,15,3,Below reorder
+SKU-103,Packing Tape 50m,8,10,2,Below reorder
+SKU-104,Desk Lamp,6,4,0,OK
+SKU-105,USB-C Cable 2m,25,10,0,OK
+SKU-106,Mouse Pad,3,8,5,Below reorder
+SKU-107,Shipping Labels 100,18,10,0,OK
+SKU-108,Stapler,14,5,0,OK
+
+Items below reorder,3
+SKU-107 cost on Inventory_Raw,2.9
+SKU-107 cost on Products,3.2
+Difference,-0.3
+Category revenue equals month revenue?,Yes
+Category units equal month units?,Yes
