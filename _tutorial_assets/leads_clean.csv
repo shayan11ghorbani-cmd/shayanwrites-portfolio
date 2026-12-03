@@ -1,0 +1,8 @@
+name,email,phone,company,flags
+Jane Doe,jane@acme.com,555-201-0182,Acme,duplicate_email;duplicate_phone
+jane doe,Jane@Acme.com,1 (555) 201-0182,ACME Inc,duplicate_email;duplicate_phone
+John Smith,john@@beta.io,5552011234,Beta,invalid_email;duplicate_phone;duplicate_name_company
+Mary Johnson,,+1-555-201-0199,Gamma LLC,missing_email
+JOHN SMITH,john@beta.io,555-201-1234,Beta,duplicate_phone;duplicate_name_company
+Alex Chen,alex@orbit.dev,555.201.0170,Orbit,ok
+,not-an-email,555-201-0100,Delta,invalid_email
